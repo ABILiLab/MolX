@@ -1,4 +1,4 @@
-# MolX: A Graph-Transformer Foundation Model for Bioactive Molecule Prediction
+# MolX: A Geometric Foundation Model for Protein–Ligand Modelling
 
 This model is a graph Transformer foundation model that jointly learns geometric and chemical representations of protein pockets and ligands from large-scale 3D structural data. MolX integrates over 3 million protein
 pockets and 5 million molecules, representing both entities as E(3)-equivariant graphs that preserve spatial geometry and chemical context.
